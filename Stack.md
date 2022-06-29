@@ -6,20 +6,25 @@
 ---
 * Axios
 * React
-* React-Router
-* React-Router-Dom
+* HTML
+* CSS
 * Redux
+* Styled-components
 
 ### Backend
 ---
 * Node.js
 * Experss.js
-* JWT
-* MongoDB
-* GitBook
+* Sequeilze
+* OAuth
+* MYSQL
+* RDS
 
 
-### Deploy
+### Deployment
 ---
 * EC2
+* ELB
+* CloudFront
+* Route53
 * S3
