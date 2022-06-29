@@ -1,4 +1,4 @@
-### Bare Minimum
+### 💪Bare Minimum
 
 ----
 
