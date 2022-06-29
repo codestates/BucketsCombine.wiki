@@ -1,17 +1,25 @@
-### 사용된 Stack
-Pic
+### 공통적으로 사용된 Stack
+* Javascript
+* Git
 
-Frontend
---
-1. 
-2. 
+### Frontend
+---
+* Axios
+* React
+* React-Router
+* React-Router-Dom
+* Redux
 
-Backend
---
-1.
-2. 
+### Backend
+---
+* Node.js
+* Experss.js
+* JWT
+* MongoDB
+* GitBook
 
-Deploy
+
+### Deploy
 --
-1.
-2.
+* EC2
+* S3
