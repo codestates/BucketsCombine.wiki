@@ -68,10 +68,10 @@ ex) Github 소셜 로그인 기능이 필요합니다.
 ---
 ### Git 규칙
 * feature 브랜치(branch)에서 작업
-* dev에서 브렌치 생성
+* dev에서 브치 생성
 * main에 직접 푸쉬 X / Pull request O
 * Pull request 생성 전 리베이스하는 동안 잠재적인 충동 제거
-* 병합 후, 로컬과 원격에 있는 feature 브렌치 삭제
-* feature 브렌치의 빌드 검사 / 코드 스타일 체크 등 모든 테스트 통과 검증 후 Pull request
+* 병합 후, 로컬과 원격에 있는 feature 브랜치 삭제
+* feature 브랜치의 빌드 검사 / 코드 스타일 체크 등 모든 테스트 통과 검증 후 Pull request
 * .gitignore 사용
 
