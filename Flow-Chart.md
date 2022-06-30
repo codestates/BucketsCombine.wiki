@@ -1,6 +1,6 @@
 ## Front-end
 
-![Untitled_Diagram drawio_1 copy](https://user-images.githubusercontent.com/93623572/176573730-41dbacc0-75d1-497f-9365-ca9179bb142d.png)
+![스크린샷 2022-06-30 오후 10 58 45](https://user-images.githubusercontent.com/93623572/176696621-43afae8f-55aa-4e71-bd7d-df1ade483f16.png)
 
 ## Back-end
 
