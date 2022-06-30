@@ -1,2 +1,2 @@
 ## BucketsCombine API
-[API](https://beggin823.gitbook.io/bucketscombine/)
+🤜[Click Me!](https://beggin823.gitbook.io/bucketscombine/)
