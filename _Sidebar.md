@@ -1,5 +1,7 @@
 * [Home](https://github.com/codestates/BucketsCombine/wiki)
-* [Team](https://github.com/codestates/BucketsCombine/wiki/Team)
+* Team
+    * [Work-logs](https://github.com/codestates/BucketsCombine/wiki/Work-logs)
+    * [Team Rule](https://github.com/codestates/BucketsCombine/wiki/Team-Rule)
 * Plan
     * [Requirement](https://github.com/codestates/BucketsCombine/wiki/Requirements)
     * [Flow Chart](https://github.com/codestates/BucketsCombine/wiki/Flow-Chart)
