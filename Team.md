@@ -12,7 +12,34 @@ Name | Position | GitHub ID | E-mail | Blog
 이태훈 | Back-end | beggin0 | beggin823@gmail.com | https://velog.io/@ostar
 ---
 
-### Team Rule
+## 사용 stack
+
+### Frontend
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=JavaScript&logoColor=white"/></a>
+<img src="https://img.shields.io/badge/react-61DAFB?style=for-the-badge&logo=react&logoColor=white"/></a>
+<img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=HTML5&logoColor=white"/></a>
+<img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=CSS3&logoColor=white"/></a>
+<img src="https://img.shields.io/badge/redux-764ABC?style=for-the-badge&logo=redux&logoColor=white"/></a>
+<img src="https://img.shields.io/badge/axios-2A1659?style=for-the-badge&logo=axios&logoColor=white"/></a>
+<img src="https://img.shields.io/badge/Styled_components-DB7093?style=for-the-badge&logo=styled-components&logoColor=white"/></a>
+
+### Backend
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=Node.js&logoColor=white"/></a>
+<img src="https://img.shields.io/badge/express-000000?style=for-the-badge&logo=express&logoColor=white"/></a>
+<img src="https://img.shields.io/badge/Sequelize-52B0E7?style=for-the-badge&logo=Sequelize&logoColor=white"/></a>
+<img src="https://img.shields.io/badge/OAuth-334455?style=for-the-badge&logo=OAuth&logoColor=white"/></a>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=MySQL&logoColor=white"/></a>
+<img src="https://img.shields.io/badge/Amazon AWS-232F3E?style=for-the-badge&logo=Amazon%20AWS&logoColor=white"/>
+
+### Deployment
+* RDS
+* EC2
+* ELB
+* CloudFront
+* Route53
+* S3
+
+# Team Rule
 ### 커밋 메시지 규칙
 1. 제목과 본문을 한 줄 띄워 분리하기
 2. 제목은 영문 기준 50자 이내로 적기
@@ -126,37 +153,4 @@ NPM v8.5.5
 * 병합 후, 로컬과 원격에 있는 feature 브랜치 삭제
 * feature 브랜치의 빌드 검사 / 코드 스타일 체크 등 모든 테스트 통과 검증 후 Pull request
 * .gitignore 사용
-
-## Stack
-### 공통적으로 사용된 Stack
-* Javascript
-* Git
-
-### Frontend
----
-* Axios
-* React
-* HTML
-* CSS
-* Redux
-* Styled-components
-
-### Backend
----
-* Node.js
-* Experss.js
-* Sequeilze
-* OAuth
-* MYSQL
-* RDS
-
-
-### Deployment
----
-* EC2
-* ELB
-* CloudFront
-* Route53
-* S3
-
 
