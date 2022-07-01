@@ -29,15 +29,16 @@ Name | Position | GitHub ID | E-mail | Blog
 <img src="https://img.shields.io/badge/Sequelize-52B0E7?style=for-the-badge&logo=Sequelize&logoColor=white"/></a>
 <img src="https://img.shields.io/badge/OAuth-334455?style=for-the-badge&logo=OAuth&logoColor=white"/></a>
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=MySQL&logoColor=white"/></a>
-<img src="https://img.shields.io/badge/Amazon AWS-232F3E?style=for-the-badge&logo=Amazon%20AWS&logoColor=white"/>
 
 ### Deployment
-* RDS
-* EC2
-* ELB
-* CloudFront
-* Route53
-* S3
+<img src="https://img.shields.io/badge/Amazon AWS-232F3E?style=for-the-badge&logo=Amazon%20AWS&logoColor=white"/>
+
+<img src="https://img.shields.io/badge/RDS-1572B6?style=for-the-badge"/></a>
+<img src="https://img.shields.io/badge/EC2-FF9900?style=for-the-badge&logo=EC2&logoColor=white"/></a>
+<img src="https://img.shields.io/badge/Elastic_load_balancer-F96702?style=for-the-badge"/></a>
+<img src="https://img.shields.io/badge/CloudFront-C70D2C?style=for-the-badge&logo=CloudFront&logoColor=white"/></a>
+<img src="https://img.shields.io/badge/Route53-EB5205?style=for-the-badge&logo=Route53&logoColor=white"/></a>
+<img src="https://img.shields.io/badge/S3-569A31?style=for-the-badge&logo=S3&logoColor=white"/></a>
 
 # Team Rule
 ### 커밋 메시지 규칙
