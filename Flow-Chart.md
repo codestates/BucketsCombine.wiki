@@ -1,6 +1,6 @@
 ## Front-end
 
-![스크린샷 2022-07-01 오전 10 33 26](https://user-images.githubusercontent.com/93623572/176805290-b43e5f64-6081-4807-b407-77dcf110a595.png)
+![스크린샷 2022-07-01 오후 2 55 47](https://user-images.githubusercontent.com/93623572/176832785-e94cc928-04e5-4dc6-8df1-594e23ca6280.png)
 
 ## Back-end
 
