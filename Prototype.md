@@ -1,4 +1,4 @@
-# WireFrame
+# Prototype
 
 [Figma 링크](https://www.figma.com/file/L4o7qmv4bJzElIxuwItZ5N/Buckets-Combine?node-id=0%3A1)
 
