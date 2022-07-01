@@ -3,7 +3,7 @@
 * Plan
     * [Requirement](https://github.com/codestates/BucketsCombine/wiki/Requirements)
     * [Flow Chart](https://github.com/codestates/BucketsCombine/wiki/Flow-Chart)
-    * [Wire Frame](https://github.com/codestates/BucketsCombine/wiki/%EC%99%80%EC%9D%B4%EC%96%B4%ED%94%84%EB%A0%88%EC%9E%84)
+    * [Prototype](https://github.com/codestates/BucketsCombine/wiki/%08Prototype)
     * [DB Schema](https://github.com/codestates/BucketsCombine/wiki/DB-%EC%8A%A4%ED%82%A4%EB%A7%88)
     * [API](https://github.com/codestates/BucketsCombine/wiki/API)
 * Tech
