@@ -75,3 +75,35 @@ ex) Github 소셜 로그인 기능이 필요합니다.
 * feature 브랜치의 빌드 검사 / 코드 스타일 체크 등 모든 테스트 통과 검증 후 Pull request
 * .gitignore 사용
 
+### 공통적으로 사용된 Stack
+* Javascript
+* Git
+
+### Frontend
+---
+* Axios
+* React
+* HTML
+* CSS
+* Redux
+* Styled-components
+
+### Backend
+---
+* Node.js
+* Experss.js
+* Sequeilze
+* OAuth
+* MYSQL
+* RDS
+
+
+### Deployment
+---
+* EC2
+* ELB
+* CloudFront
+* Route53
+* S3
+
+
