@@ -24,7 +24,7 @@
 -- | -- | --
 main | main | 프로덕션 스냅샷가장 최신의 배포된 버전
 dev | dev | 릴리즈 계획에 따라서 Github에서 기본 브랜치로 지정
-feature | feature/이슈번호-이름feature/1-branch-name | dev에 병합
+feature | feature/기능이름/이슈번호-이슈명 | dev에 병합
 
 ### PR 형식
 
@@ -90,7 +90,8 @@ ex) Github 소셜 로그인 기능이 필요합니다.
 - clientLogin
 ### 파일 & 생성자 이름 - Pascal-case
 - ClientSide
-### node & npm 버전 통일
+
+### 버전 통일
 Node v16.15.0
 NPM v8.5.5
 
