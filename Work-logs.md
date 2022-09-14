@@ -15,7 +15,29 @@
 <img src="https://img.shields.io/badge/axios-2A1659?style=for-the-badge&logo=&logoColor=white"/></a>
 <img src="https://img.shields.io/badge/figma-F24E1E?style=for-the-badge&logo=&logoColor=white"/></a>
 
+🧑‍💻 Works : <br/>
+| 페이지 섹션 | Main | Cards | Stamped | My Bucket | My Profile | Sign In | Sign Up | OAuth Sign Up |
+| -- | -- | -- | -- | -- | -- | -- | -- | -- |
+|구현 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 
+와이어프레임, 프로토타입 작성 <br/>
+반응형 웹페이지 구현 <br/>
+
+카드/스템프 CRUD 및 제목, 태그, 설명 유효성 검사 <br/>
+카드/스템프 검색 기능 구현 <br/>
+
+모달 창 (카드, 스템프, 카드 생성, 카드 수정, 유저 정보) 구현 <br/>
+
+My Bucket에 담기, 빼기 기능 구현 <br/>
+My Profile 회원정보 수정 및 유효성 검사 구현<br/>
+
+로그인, 로그아웃, 회원가입 및 유효성 검사, 중복 검사 구현<br/>
+
+파일 업로드 구현 <br/>
+이메일 인증 구현 <br/>
+카카오, 구글 OAuth 구현 <br/>
+
+---
 
 ### 팀원 : 이윤창<br/>
 <img src="https://img.shields.io/badge/Front--end-D77310?style=for-the-badge&logo=&logoColor=black"/></a>
@@ -34,6 +56,19 @@
 <img src="https://img.shields.io/badge/redux-764ABC?style=for-the-badge&logo=redux&logoColor=white"/></a>
 <img src="https://img.shields.io/badge/axios-2A1659?style=for-the-badge&logo=&logoColor=white"/></a>
 
+🧑‍💻 Works : <br/>
+| 페이지 섹션 | Main | Cards | Stamped | My Bucket | My Profile | Sign In | Sign Up | OAuth Sign Up |
+| -- | -- | -- | -- | -- | -- | -- | -- | -- |
+|구현 |  |  |  | ✅ | ✅ |  |  |  |
+
+카드/스템프 태그 구현 <br/>
+모달 창 (카드, 스템프, 카드 생성, 유저 정보) 구현 <br/>
+
+My Profile 회원정보 수정 구현<br/>
+
+로그인, 로그아웃, 회원가입 및 유효성 검사, 중복 검사 구현<br/>
+
+---
 
 ### 팀원 : 이현석<br/>
 <img src="https://img.shields.io/badge/Front--end-D77310?style=for-the-badge&logo=&logoColor=black"/></a>
@@ -51,6 +86,14 @@
 <img src="https://img.shields.io/badge/Styled_components-DB7093?style=for-the-badge&logo=styled-components&logoColor=white"/></a>
 <img src="https://img.shields.io/badge/axios-2A1659?style=for-the-badge&logo=&logoColor=white"/></a>
 
+🧑‍💻 Works : <br/>
+| 페이지 섹션 | Main | Cards | Stamped | My Bucket | My Profile | Sign In | Sign Up | OAuth Sign Up |
+| -- | -- | -- | -- | -- | -- | -- | -- | -- |
+|구현 |  |  |  |  |  | ✅ | ✅ |  |
+
+로그인, 회원가입 및 유효성 검사, 중복 검사 구현<br/>
+
+---
 
 ### 팀원 : 김도훈<br/>
 <img src="https://img.shields.io/badge/Back--end-2490D7?style=for-the-badge&logo=&logoColor=black"/></a>
@@ -68,6 +111,9 @@
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=MySQL&logoColor=white"/></a>
 <img src="https://img.shields.io/badge/Amazon AWS-232F3E?style=for-the-badge&logo=Amazon%20AWS&logoColor=white"/>
 
+🧑‍💻 Works : <br/>
+
+---
 
 ### 팀원 : 이태훈<br/>
 <img src="https://img.shields.io/badge/Back--end-2490D7?style=for-the-badge&logo=&logoColor=black"/></a>
