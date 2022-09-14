@@ -1,4 +1,4 @@
-### 팀장 : 윤태영<br/>
+## 팀장 : 윤태영<br/>
 <img src="https://img.shields.io/badge/Front--end-D77310?style=for-the-badge&logo=&logoColor=black"/></a>
 [<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=GitHub&logoColor=white"/></a>](https://github.com/SHREWDIE-38)
 [<img src="https://img.shields.io/badge/SHREWDIE--38-555555?style=for-the-badge&logo=&logoColor=white"/></a>](https://github.com/SHREWDIE-38)<br/>
@@ -39,7 +39,7 @@ My Profile 회원정보 수정 및 유효성 검사<br/>
 
 ---
 
-### 팀원 : 이윤창<br/>
+## 팀원 : 이윤창<br/>
 <img src="https://img.shields.io/badge/Front--end-D77310?style=for-the-badge&logo=&logoColor=black"/></a>
 [<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=GitHub&logoColor=white"/></a>](https://github.com/hujy4023)
 [<img src="https://img.shields.io/badge/hujy4023-555555?style=for-the-badge&logo=&logoColor=white"/></a>](https://github.com/hujy4023)
@@ -61,14 +61,14 @@ My Profile 회원정보 수정 및 유효성 검사<br/>
 | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 |구현 |  |  |  | ✅ | ✅ |  |  |  |
 
-카드/스템프 태그 기능 <br/>
+카드/스템프 CRUD 및 제목, 태그, 설명 유효성 검사 <br/>
 모달 창 (카드, 스템프, 카드 생성, 유저 정보) <br/>
 
 My Profile 회원정보 수정 기능<br/>
 
 ---
 
-### 팀원 : 이현석<br/>
+## 팀원 : 이현석<br/>
 <img src="https://img.shields.io/badge/Front--end-D77310?style=for-the-badge&logo=&logoColor=black"/></a>
 [<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=GitHub&logoColor=white"/></a>](https://github.com/leehunds)
 [<img src="https://img.shields.io/badge/leehunds-555555?style=for-the-badge&logo=&logoColor=white"/></a>](https://github.com/leehunds)
@@ -93,7 +93,7 @@ My Profile 회원정보 수정 기능<br/>
 
 ---
 
-### 팀원 : 김도훈<br/>
+## 팀원 : 김도훈<br/>
 <img src="https://img.shields.io/badge/Back--end-2490D7?style=for-the-badge&logo=&logoColor=black"/></a>
 [<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=GitHub&logoColor=white"/></a>](https://github.com/mianhe89)
 [<img src="https://img.shields.io/badge/mianhe89-555555?style=for-the-badge&logo=&logoColor=white"/></a>](https://github.com/mianhe89)
@@ -111,28 +111,27 @@ My Profile 회원정보 수정 기능<br/>
 
 🧑‍💻 Works : <br/>
 
-API 작성
-Sequelize Model, Migrate files 작성
-데이터베이스 환경 및 스키마 작성 (Work Bench)
+API 작성<br/>
+Sequelize Model, Migrate files 작성<br/>
+데이터베이스 환경 및 스키마 작성 (Work Bench)<br/>
 
-AWS HTTPS 서버 환경 구축
-AWS S3 이미지 업로드 기능
-배포 자동화 자동화 기능
+AWS HTTPS 서버 환경 구축<br/>
+AWS S3 이미지 업로드 기능<br/>
+배포 자동화 자동화 기능<br/>
 
+카드 CRUD 기능<br/>
+유저 CRUD 기능<br/>
+태그 CRUD 기능<br/>
+카드 담기, 빼기 기능<br/>
+스템프 카드 추가 기능<br/>
+패스워드 토큰 검사 및 수정 기능<br/>
 
-카드 CRUD 기능
-유저 CRUD 기능
-태그 CRUD 기능
-카드 담기, 빼기 기능
-스템프 카드 추가 기능
-패스워드 토큰 검사 및 수정 기능
-
-이메일 인증 기능 (NodeMailer)
-구글, 카카오 Oauth 2.0 로그인, 회원가입
+이메일 인증 기능 (NodeMailer)<br/>
+구글, 카카오 Oauth 2.0 로그인, 회원가입<br/>
 
 ---
 
-### 팀원 : 이태훈<br/>
+## 팀원 : 이태훈<br/>
 <img src="https://img.shields.io/badge/Back--end-2490D7?style=for-the-badge&logo=&logoColor=black"/></a>
 [<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=GitHub&logoColor=white"/></a>](https://github.com/beggin0)
 [<img src="https://img.shields.io/badge/beggin0-555555?style=for-the-badge&logo=&logoColor=white"/></a>](https://github.com/beggin0)
@@ -150,20 +149,20 @@ AWS S3 이미지 업로드 기능
 
 🧑‍💻 Works : <br/>
 
-API 작성
-Sequelize Model, Migrate files 작성
-데이터베이스 환경 및 스키마 작성 (Work Bench)
+API 작성<br/>
+Sequelize Model, Migrate files 작성<br/>
+데이터베이스 환경 및 스키마 작성 (Work Bench)<br/>
 
-AWS HTTPS 배포
-AWS S3 이미지 업로드 기능
-배포 자동화 자동화 기능
+AWS HTTPS 배포<br/>
+AWS S3 이미지 업로드 기능<br/>
+배포 자동화 자동화 기능<br/>
 
-카드 CRUD 기능
-유저 CRUD 기능
-태그 CRUD 기능
-카드 담기, 빼기 기능
-스템프 카드 추가 기능
-패스워드 토큰 검사 및 수정 기능
+카드 CRUD 기능<br/>
+유저 CRUD 기능<br/>
+태그 CRUD 기능<br/>
+카드 담기, 빼기 기능<br/>
+스템프 카드 추가 기능<br/>
+패스워드 토큰 검사 및 수정 기능<br/>
 
-이메일 인증 기능 (NodeMailer)
-구글, 카카오 Oauth 2.0 로그인, 회원가입
+이메일 인증 기능 (NodeMailer)<br/>
+구글, 카카오 Oauth 2.0 로그인, 회원가입<br/>
