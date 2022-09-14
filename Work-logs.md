@@ -16,9 +16,9 @@
 <img src="https://img.shields.io/badge/figma-F24E1E?style=for-the-badge&logo=&logoColor=white"/></a>
 
 🧑‍💻 Works : <br/>
-| 페이지 섹션 | Main | Cards | Stamped | My Bucket | My Profile | Sign In | Sign Up | OAuth Sign Up |
-| -- | -- | -- | -- | -- | -- | -- | -- | -- |
-|구현 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| 페이지 섹션 | Main | Cards | Stamped | My Bucket | My Profile | Sign In | Sign Up | OAuth Sign Up | Modal Windows |
+| -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+|구현 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 
 와이어프레임, 프로토타입 <br/>
 반응형 웹페이지 <br/>
@@ -33,8 +33,8 @@ My Profile 회원정보 수정 및 유효성 검사<br/>
 
 로그인, 로그아웃, 회원가입 및 유효성 검사, 중복 검사<br/>
 
-파일 업로드 <br/>
-이메일 인증 <br/>
+프로필, stamped 사진 업로드 기능<br/>
+이메일 인증 기능<br/>
 구글, 카카오 Oauth 2.0 로그인, 회원가입 <br/>
 
 ---
@@ -57,11 +57,11 @@ My Profile 회원정보 수정 및 유효성 검사<br/>
 <img src="https://img.shields.io/badge/axios-2A1659?style=for-the-badge&logo=&logoColor=white"/></a>
 
 🧑‍💻 Works : <br/>
-| 페이지 섹션 | Main | Cards | Stamped | My Bucket | My Profile | Sign In | Sign Up | OAuth Sign Up |
-| -- | -- | -- | -- | -- | -- | -- | -- | -- |
-|구현 |  |  |  | ✅ | ✅ |  |  |  |
+| 페이지 섹션 | Main | Cards | Stamped | My Bucket | My Profile | Sign In | Sign Up | OAuth Sign Up | Modal Windows |
+| -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+|구현 |  |  |  |  | ✅ |  |  |  | ✅ |
 
-카드/스템프 CRUD 및 제목, 태그, 설명 유효성 검사 <br/>
+카드/스템프 CRUD 및 태그 유효성 검사 <br/>
 모달 창 (카드, 스템프, 카드 생성, 유저 정보) <br/>
 
 My Profile 회원정보 수정 기능<br/>
@@ -85,9 +85,9 @@ My Profile 회원정보 수정 기능<br/>
 <img src="https://img.shields.io/badge/axios-2A1659?style=for-the-badge&logo=&logoColor=white"/></a>
 
 🧑‍💻 Works : <br/>
-| 페이지 섹션 | Main | Cards | Stamped | My Bucket | My Profile | Sign In | Sign Up | OAuth Sign Up |
-| -- | -- | -- | -- | -- | -- | -- | -- | -- |
-|구현 |  |  |  |  |  | ✅ | ✅ |  |
+| 페이지 섹션 | Main | Cards | Stamped | My Bucket | My Profile | Sign In | Sign Up | OAuth Sign Up | Modal Windows |
+| -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+|구현 |  |  |  |  |  | ✅ | ✅ |  |  |
 
 로그인, 회원가입 및 유효성 검사, 중복 검사<br/>
 
