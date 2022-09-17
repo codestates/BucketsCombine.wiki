@@ -5,7 +5,7 @@
 ✉️ E-mail : tyoon225@gmail.com<br/>
 ✏️ Blog : https://velog.io/@tyoon225<br/>
 
-⚙️ Stack<br/>
+⚙️ Stack : <br/>
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=JavaScript&logoColor=white"/></a>
 <img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=HTML5&logoColor=white"/></a>
 <img src="https://img.shields.io/badge/react-61DAFB?style=for-the-badge&logo=react&logoColor=white"/></a>
@@ -20,22 +20,22 @@
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 |구현 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 
-와이어프레임, 프로토타입 <br/>
-반응형 웹페이지 <br/>
+* 와이어프레임, 프로토타입 
+* 반응형 웹페이지
 
-카드/스템프 CRUD 및 제목, 태그, 설명 유효성 검사 <br/>
-카드/스템프 검색 기능 <br/>
+* 카드/스템프 CRUD 및 제목, 태그, 설명 유효성 검사 
+* 카드/스템프 검색 기능 
 
-모달 창 (카드, 스템프, 카드 생성, 카드 수정, 유저 정보) <br/>
+* 모달 창 (카드, 스템프, 카드 생성, 카드 수정, 유저 정보) 
 
-My Bucket에 담기, 빼기 기능 <br/>
-My Profile 회원정보 수정 및 유효성 검사<br/>
+* My Bucket에 담기, 빼기 기능 
+* My Profile 회원정보 수정 및 유효성 검사
 
-로그인, 로그아웃, 회원가입 및 유효성 검사, 중복 검사<br/>
+* 로그인, 로그아웃, 회원가입 및 유효성 검사, 중복 검사
 
-프로필, stamped 사진 업로드 기능<br/>
-이메일 인증 기능<br/>
-구글, 카카오 Oauth 2.0 로그인, 회원가입 <br/>
+* 프로필, stamped 사진 업로드 기능
+* 이메일 인증 기능
+* 구글, 카카오 Oauth 2.0 로그인, 회원가입
 
 ---
 
@@ -47,7 +47,7 @@ My Profile 회원정보 수정 및 유효성 검사<br/>
 ✉️ E-mail : hujy4023@gamil.com<br/>
 ✏️ Blog : https://velog.io/@hujy4023<br/>
 
-⚙️ Stack<br/>
+⚙️ Stack : <br/>
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=JavaScript&logoColor=white"/></a>
 <img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=HTML5&logoColor=white"/></a>
 <img src="https://img.shields.io/badge/react-61DAFB?style=for-the-badge&logo=react&logoColor=white"/></a>
@@ -61,10 +61,10 @@ My Profile 회원정보 수정 및 유효성 검사<br/>
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 |구현 |  |  |  |  | ✅ |  |  |  | ✅ |
 
-카드/스템프 CRUD 및 태그 유효성 검사 <br/>
-모달 창 (카드, 스템프, 카드 생성, 유저 정보) <br/>
+* 카드/스템프 CRUD 및 태그 유효성 검사
+* 모달 창 (카드, 스템프, 카드 생성, 유저 정보) 
 
-My Profile 회원정보 수정 기능<br/>
+* My Profile 회원정보 수정 기능<br/>
 
 ---
 
@@ -76,7 +76,7 @@ My Profile 회원정보 수정 기능<br/>
 ✉️ E-mail : leehyunseok92@gamil.com<br/>
 ✏️ Blog : https://velog.io/@leehunds<br/>
 
-⚙️ Stack<br/>
+⚙️ Stack : <br/>
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=JavaScript&logoColor=white"/></a>
 <img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=HTML5&logoColor=white"/></a>
 <img src="https://img.shields.io/badge/react-61DAFB?style=for-the-badge&logo=react&logoColor=white"/></a>
@@ -89,7 +89,7 @@ My Profile 회원정보 수정 기능<br/>
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 |구현 |  |  |  |  |  | ✅ | ✅ |  |  |
 
-로그인, 회원가입 및 유효성 검사, 중복 검사<br/>
+* 로그인, 회원가입 및 유효성 검사, 중복 검사
 
 ---
 
@@ -101,7 +101,7 @@ My Profile 회원정보 수정 기능<br/>
 ✉️ E-mail : mianhe89@gmail.com<br/>
 ✏️ Blog : https://blog.naver.com/mianhe89<br/>
 
-⚙️ Stack<br/>
+⚙️ Stack : <br/>
 <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=Node.js&logoColor=white"/></a>
 <img src="https://img.shields.io/badge/express-000000?style=for-the-badge&logo=express&logoColor=white"/></a>
 <img src="https://img.shields.io/badge/Sequelize-52B0E7?style=for-the-badge&logo=Sequelize&logoColor=white"/></a>
@@ -111,23 +111,23 @@ My Profile 회원정보 수정 기능<br/>
 
 🧑‍💻 Works : <br/>
 
-API 작성<br/>
-Sequelize Model, Migrate files 작성<br/>
-데이터베이스 환경 및 스키마 작성 (Work Bench)<br/>
+* API 작성
+* Sequelize Model, Migrate files 작성
+* 데이터베이스 환경 및 스키마 작성 (Work Bench)
 
-AWS HTTPS 서버 환경 구축<br/>
-AWS S3 이미지 업로드 기능<br/>
-배포 자동화 자동화 기능<br/>
+* AWS HTTPS 서버 환경 구축
+* AWS S3 이미지 업로드 기능
+* 배포 자동화 자동화 기능
 
-카드 CRUD 기능<br/>
-유저 CRUD 기능<br/>
-태그 CRUD 기능<br/>
-카드 담기, 빼기 기능<br/>
-스템프 카드 추가 기능<br/>
-패스워드 토큰 검사 및 수정 기능<br/>
+* 카드 CRUD 기능
+* 유저 CRUD 기능
+* 태그 CRUD 기능
+* 카드 담기, 빼기 기능
+* 스템프 카드 추가 기능
+* 패스워드 토큰 검사 및 수정 기능
 
-이메일 인증 기능 (NodeMailer)<br/>
-구글, 카카오 Oauth 2.0 로그인, 회원가입<br/>
+* 이메일 인증 기능 (NodeMailer)
+* 구글, 카카오 Oauth 2.0 로그인, 회원가입
 
 ---
 
@@ -139,7 +139,7 @@ AWS S3 이미지 업로드 기능<br/>
 ✉️ E-mail : beggin823@gmail.com<br/>
 ✏️ Blog : https://velog.io/@ostar<br/>
 
-⚙️ Stack<br/>
+⚙️ Stack : <br/>
 <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=Node.js&logoColor=white"/></a>
 <img src="https://img.shields.io/badge/express-000000?style=for-the-badge&logo=express&logoColor=white"/></a>
 <img src="https://img.shields.io/badge/Sequelize-52B0E7?style=for-the-badge&logo=Sequelize&logoColor=white"/></a>
@@ -149,20 +149,20 @@ AWS S3 이미지 업로드 기능<br/>
 
 🧑‍💻 Works : <br/>
 
-API 작성<br/>
-Sequelize Model, Migrate files 작성<br/>
-데이터베이스 환경 및 스키마 작성 (Work Bench)<br/>
+* API 작성
+* Sequelize Model, Migrate files 작성
+* 데이터베이스 환경 및 스키마 작성 (Work Bench)
 
-AWS HTTPS 배포<br/>
-AWS S3 이미지 업로드 기능<br/>
-배포 자동화 자동화 기능<br/>
+* AWS HTTPS 배포
+* AWS S3 이미지 업로드 기능
+* 배포 자동화 자동화 기능
 
-카드 CRUD 기능<br/>
-유저 CRUD 기능<br/>
-태그 CRUD 기능<br/>
-카드 담기, 빼기 기능<br/>
-스템프 카드 추가 기능<br/>
-패스워드 토큰 검사 및 수정 기능<br/>
+* 카드 CRUD 기능
+* 유저 CRUD 기능
+* 태그 CRUD 기능
+* 카드 담기, 빼기 기능
+* 스템프 카드 추가 기능
+* 패스워드 토큰 검사 및 수정 기능
 
-이메일 인증 기능 (NodeMailer)<br/>
-구글, 카카오 Oauth 2.0 로그인, 회원가입<br/>
+* 이메일 인증 기능 (NodeMailer)
+* 구글, 카카오 Oauth 2.0 로그인, 회원가입
